@@ -44,7 +44,7 @@ try:
     from google.auth.transport.requests import Request
     from google.oauth2.credentials import Credentials
     from google.oauth2 import service_account
-    from google_auth_oauthlib.oauth2session import OAuth2Session
+    from google_auth_oauthlib import flow
     import requests
 except ImportError as e:
     print(f"Missing required dependencies. Install with: pip install google-api-python-client google-auth google-auth-oauthlib requests", file=sys.stderr)
